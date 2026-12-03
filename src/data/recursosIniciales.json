@@ -1,0 +1,38 @@
+[
+  {
+    "id": "gespro-001",
+    "titulo": "Guía de Introducción a la Lógica de Programación con Python",
+    "area": "Programación",
+    "nivel": "Educación Técnica",
+    "tipo": "Guía didáctica",
+    "descripcion": "Material paso a paso para estudiantes de décimo año sobre variables, estructuras condicionales y ciclos en Python.",
+    "urlRecurso": "https://recursos.mep.go.cr/",
+    "imagenPortada": "",
+    "autor": "Equipo GESPRO - DRTE",
+    "fechaCreacion": "2026-11-15"
+  },
+  {
+    "id": "gespro-002",
+    "titulo": "Simulación de Sensores Ultrasónicos con Arduino Uno",
+    "area": "Robótica",
+    "nivel": "Secundaria",
+    "tipo": "Recurso Interactivo",
+    "descripcion": "Práctica guiada en Tinkercad para medir distancias y controlar alertas visuales mediante pantalla LCD 16x2.",
+    "urlRecurso": "https://recursos.mep.go.cr/",
+    "imagenPortada": "",
+    "autor": "Equipo GESPRO - DRTE",
+    "fechaCreacion": "2026-11-20"
+  },
+  {
+    "id": "gespro-003",
+    "titulo": "Maquetación Web Responsiva con Bootstrap 5.3",
+    "area": "Diseño Web",
+    "nivel": "Educación Técnica",
+    "tipo": "Plantilla/Machote",
+    "descripcion": "Plantilla base y manual de buenas prácticas para construir interfaces adaptables utilizando el sistema de grillas de Bootstrap.",
+    "urlRecurso": "https://recursos.mep.go.cr/",
+    "imagenPortada": "",
+    "autor": "Equipo GESPRO - DRTE",
+    "fechaCreacion": "2026-12-01"
+  }
+]
